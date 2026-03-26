@@ -9,7 +9,7 @@
 
 - 📫 How to reach me **neerajbisht8126@gmail.com**
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1rmQJ2ARxcXQP_75z46ceAu6oQ49FmwyS/view](https://drive.google.com/file/d/1rmQJ2ARxcXQP_75z46ceAu6oQ49FmwyS/view)
+- 📄 Know about my experiences [https://drive.google.com/file/d/1VFJic9zz3wUCuQ56EhcL9TrzwwPbsEGv/view?usp=sharing](https://drive.google.com/file/d/1VFJic9zz3wUCuQ56EhcL9TrzwwPbsEGv/view?usp=sharing)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
